@@ -31,4 +31,4 @@ Some in-production systems I've designed and built:
 </table>
 </br>
 
-I'm currently learning and building around performance engineering and paying attention to what code does on hardware </br>
+I'm currently learning and building around performance engineering, payment systems and logistics while i build [chopsati](https://chopsati.com) </br>
